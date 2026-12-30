@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 380" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', Helvetica, Arial, sans-serif">
+<title>Trần Văn Bách</title>
+<rect x="1" y="1" width="1278" height="378" rx="18" fill="#f6f4ef" stroke="#d9d6cf" stroke-width="2"/>
+<text x="64" y="84" font-size="26" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#141414">bachtv<tspan fill="#ff5b1f">.</tspan></text>
+<text x="60" y="212" font-size="88" font-weight="700" letter-spacing="-2" fill="#141414">Trần Văn Bách</text>
+<text x="64" y="276" font-size="28" fill="#5e5b55">Technical Lead and full-stack engineer.</text>
+<text x="64" y="316" font-size="28" fill="#5e5b55">Enterprise platforms, real-time systems, open source.</text>
+<path d="M926 316V84h232" stroke="#141414" stroke-width="52" fill="none"/>
+<circle cx="1130" cy="288" r="46" fill="#ff5b1f"/>
+</svg>
